@@ -1,0 +1,36 @@
+# Database Migrations
+
+#Este directorio contiene los scripts de migración generados automáticamente por Alembic.
+
+#Cada archivo representa un cambio en la estructura de la base de datos.
+
+## Convención de nombres
+
+#Los archivos siguen el formato: `<timestamp>_<description>.py`
+
+## Ejemplo de contenido
+
+#```python
+"""Initial migration
+
+Revision ID: abc123
+Revises: 
+Create Date: 2024-01-01 12:00:00.000000
+
+"""
+from alembic import op
+import sqlalchemy as sa
+
+# revision identifiers
+revision = 'abc123'
+down_revision = None
+branch_labels = None
+depends_on = None
+
+def upgrade() -> None:
+    # Comandos para aplicar cambios
+    pass
+
+def downgrade() -> None:
+    # Comandos para revertir cambios
+    pass
